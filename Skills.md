@@ -1,5 +1,6 @@
 This list of skills is not static and may or may not update with varied frequency. If you want to add a skill of your own you can make a Pull Request or suggest it here: https://github.com/VolmitSoftware/Adapt/issues and we can look into implementing it.
 ## Agility
+https://www.youtube.com/watch?v=30IhIoCqbDI&feature=emb_title
 * Slide?
 * Super jump (Allows a Crouch jump to launch yourself up to 5 blocks High)
 * Wall jump (Jump on walls)
@@ -8,6 +9,7 @@ This list of skills is not static and may or may not update with varied frequenc
 * Running start, Sprint = Jump Boost
 * Climb Wood
 ## Architect
+https://www.youtube.com/watch?v=dFitlDhSYEg
 * Temporary blocks (Crouch off a ledge)
 * BuildersWand (Small) (You can place up to 16 blocks at once)
 * TypeReplace Blocks
@@ -30,6 +32,7 @@ Tomahawk Throw
 * Chance for Extras?
 * Deconstruction Table (De-craft to basics)
 ## Discovery
+https://www.youtube.com/watch?v=WeeaYdFANo8
 * Tiny Potato
 * Armored Elytra's
 * Worldly Armor
@@ -42,16 +45,19 @@ Tomahawk Throw
 * Xp for making Bookshelf/Book/Table
 * Better Enchant Levels
 ## Excavation
+https://www.youtube.com/watch?v=Hm93ya-QDjU
 * Dirt/Grass does not consume Durability
 * Haste while digging
 * Multitool (Merge multiple tools into one)
 ## Herbalism
+https://www.youtube.com/watch?v=-6sniin-rFg&feature=emb_title
 * Hunger Shield (up to 50% less hunger consumption)
 * Replanted (replant items by right-clicking)
 * Harvest Dupes
 * Xp Gain
 * Faster Grow Aura
 ## Hunter
+https://www.youtube.com/watch?v=-ttYCQA2bRw
 * Adrenaline (more damage lower the health)
 * Regen while in combat -> massive loss in hunger
 * Resilience in combat -> massive loss in hunger
@@ -64,6 +70,7 @@ Tomahawk Throw
 * Nether Tools Apply Wither
 * Nearby Withering applies regen
 ## Pickaxe
+https://www.youtube.com/watch?v=Ydw_473whrE
 * Chisel ores (more ore, less durability)
 * Vein-miner (Vein-miner)
 * Locate Nearest Ore:
@@ -76,6 +83,7 @@ Tomahawk Throw
 * Lunge Shots (Lunging will do damage)
 * Piercing Shot (Pierce through enemies)
 ## Rift
+https://www.youtube.com/watch?v=jI9LrIm8tAc
 * Remote Container Access (Remote Container Access)
 * Short-Ranged "blink" (teleport)
 * No-Place Ender chest (like /ec )
