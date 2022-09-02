@@ -2,7 +2,7 @@
 
 Adapt is a drag and drop solution for balanced passive abilities and skills that players can enjoy on a server.
 
-You can get Adapt on [Spigot](https://www.spigotmc.org/resources/adapt-leveling-skills-and-abilities.103790/).
+You can buy Adapt on [Spigot](https://www.spigotmc.org/resources/adapt-leveling-skills-and-abilities.103790/).
 
 If you encounter any bugs or have feature request, than use our github repo to add a [new issue](https://github.com/VolmitSoftware/Adapt/issues).
 
