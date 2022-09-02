@@ -1,3 +1,4 @@
+This list of skills is not static and may or may not update with varied frequency. If you want to add a skill of your own you can make a Pull Request or suggest it here: https://github.com/VolmitSoftware/Adapt/issues and we can look into implementing it.
 ## Agility
 * Slide?
 * Super jump (Allows a Crouch jump to launch yourself up to 5 blocks High)
