@@ -4,13 +4,12 @@ This list of skills is not static and may or may not update with varied frequenc
 * Super jump (Allows a Crouch jump to launch yourself up to 5 blocks High)
 * Wall jump (Jump on walls)
 * Wind-Up (Sprint and go faster)
-* Armor-Up (Sprint and get more armor)(you need to have it equipped)
+* Armor-Up (Sprint and get more armor)(you need to have armor equipped for it)
 * Running start, Sprint = Jump Boost
 * Climb Wood
 ## Architect
 * Temporary blocks (Crouch off a ledge)
 * BuildersWand (Small) (You can place up to 16 blocks at once)
- TypeReplace Blocks
 * TypeReplace Blocks
 * DontBreakGlass (Passive Silk-Touch for Glass only)
 * Forced Leaf Decay
