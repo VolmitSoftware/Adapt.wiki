@@ -2,4 +2,4 @@ The only commands in Adapt are debug commands for sounds and particles, which al
 
 There is also a command to give yourself experience or knowledge for every category of skills.
 
-`/adapt item <skilltree> <Number>` or as an example its `/adapt item experience discovery 100`
+`/adapt item <skilltree> <Number>` an example would be `/adapt item experience discovery 100`
