@@ -1,1 +1,0 @@
-Why did you click here if you were already on the page?
